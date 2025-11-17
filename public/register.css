@@ -1,0 +1,84 @@
+body {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    /* margin: 100px; */
+    text-align: center;
+    /* min-height: 100vh; */
+    background-image: linear-gradient(rgba(4, 190, 75, 0.1), rgba(6, 35, 12, 0.8)), url("/images/mainbg/farm2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-size: 30px;
+    padding: 0px;
+    /* position: relative; */
+    min-height: 100vh;
+    /* overflow: hidden; */
+
+}
+
+form {
+    padding: 30px;
+    display: grid;
+    /* text-align: center; */
+    border: 2px solid black;
+    border-radius: 7px;
+}
+
+label {
+    margin: 3px;
+}
+
+input {
+    margin: 7px;
+    /* text-align: center; */
+    border-radius: 5px;
+    font-size: 30px;
+    padding: 7px;
+    background-color: transparent;
+    border: 1px solid black;
+}
+textarea{
+    background-color: transparent;
+    border: 1px solid black;
+    font-size: 30px;
+}
+
+select {
+    margin: 10px;
+    text-align: center;
+    border-radius: 12px;
+    padding: 7px;
+}
+
+button {
+    margin: 10px;
+    text-align: center;
+    border-radius: 7px;
+    border: 1px solid black;
+    font-size: 30px;
+    background-color: transparent;
+    padding: 7px;
+}
+select,option{
+    border: 1px solid black;
+    font-size: 30px;
+    background-color: transparent;
+    padding: 7px;
+}
+option{
+    background-color: transparent;
+}
+
+button:hover {
+    background-color: white;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+    box-shadow: 1px 1px 1px 1px black;
+
+}
